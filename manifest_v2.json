@@ -28,7 +28,7 @@
   "downloads": {
     "xmb10": {
       "version": "1.1.6",
-      "file_name": "downloads/com.bantiaoyu.darkdeck-1.1.6.rpk",
+      "file_name": "downloads/小米手环10.rpk",
       "versionCode": 13,
       "updatelogs": [
         {
@@ -39,7 +39,7 @@
     },
     "xmb10nfc": {
       "version": "1.1.6",
-      "file_name": "downloads/com.bantiaoyu.darkdeck-1.1.6.rpk",
+      "file_name": "downloads/小米手环10-NFC.rpk",
       "versionCode": 13,
       "updatelogs": [
         {
@@ -50,7 +50,7 @@
     },
     "xmb11": {
       "version": "1.1.6",
-      "file_name": "downloads/com.bantiaoyu.darkdeck-1.1.6.rpk",
+      "file_name": "downloads/小米手环11.rpk",
       "versionCode": 13,
       "updatelogs": [
         {
@@ -61,7 +61,7 @@
     },
     "xmb11nfc": {
       "version": "1.1.6",
-      "file_name": "downloads/com.bantiaoyu.darkdeck-1.1.6.rpk",
+      "file_name": "downloads/小米手环11-NFC.rpk",
       "versionCode": 13,
       "updatelogs": [
         {
@@ -72,7 +72,7 @@
     },
     "xmb9": {
       "version": "1.1.6",
-      "file_name": "downloads/com.bantiaoyu.darkdeck-1.1.6.rpk",
+      "file_name": "downloads/小米手环9.rpk",
       "versionCode": 13,
       "updatelogs": [
         {
